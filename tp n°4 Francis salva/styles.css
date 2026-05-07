@@ -1,0 +1,52 @@
+:root {
+    --fuente: sans-serif;
+    --color-texto: rgb(92, 109, 53);
+    --color-fondo: rgb(151, 231, 162);
+    --color-primario: rgb(114, 172, 138);
+    --color-claro: rgb(32, 212, 182);
+}
+body {
+    font-family: var(--fuente);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    font-size: 16px;
+    line-height: 1.6;
+}
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-primario);
+ margin-bottom: 12px;
+}
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+a {
+ color: var(--color-primario);
+ text-decoration: none;
+}
+header {
+ background-color: var(--color-primario);
+ color: rgb(75, 114, 165);
+ padding: 24px 32px;
+ text-align: center;
+}
+header h1 {
+ color: rgb(11, 53, 100);
+ margin-bottom: 12px;
+}
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 8px;
+}
+nav a:hover {
+    color: rgb(74, 74, 207);
+    border-bottom: 2px solid rgb(86, 160, 68);
+}
